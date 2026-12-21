@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "type": "bounding-box-labels",
+  "boundingBoxes": {
+    "test_0001.png": [
+      {
+        "label": "defect_part",
+        "x": 35,
+        "y": 18,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "test_0002.png": [
+      {
+        "label": "foreign_object",
+        "x": 32,
+        "y": 28,
+        "width": 30,
+        "height": 21
+      }
+    ],
+    "test_0003.png": [
+      {
+        "label": "good_part",
+        "x": 34,
+        "y": 22,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0004.png": [
+      {
+        "label": "defect_part",
+        "x": 30,
+        "y": 35,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "test_0005.png": [
+      {
+        "label": "foreign_object",
+        "x": 32,
+        "y": 20,
+        "width": 22,
+        "height": 24
+      }
+    ],
+    "test_0006.png": [
+      {
+        "label": "good_part",
+        "x": 61,
+        "y": 56,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "test_0007.png": [
+      {
+        "label": "defect_part",
+        "x": 58,
+        "y": 48,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0008.png": [
+      {
+        "label": "foreign_object",
+        "x": 53,
+        "y": 52,
+        "width": 30,
+        "height": 21
+      }
+    ],
+    "test_0009.png": [
+      {
+        "label": "good_part",
+        "x": 27,
+        "y": 19,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0010.png": [
+      {
+        "label": "defect_part",
+        "x": 15,
+        "y": 31,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 50,
+        "y": 23,
+        "width": 26,
+        "height": 24
+      }
+    ],
+    "test_0011.png": [
+      {
+        "label": "foreign_object",
+        "x": 22,
+        "y": 22,
+        "width": 15,
+        "height": 27
+      },
+      {
+        "label": "good_part",
+        "x": 54,
+        "y": 20,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0012.png": [
+      {
+        "label": "good_part",
+        "x": 10,
+        "y": 38,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 52,
+        "y": 27,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0013.png": [
+      {
+        "label": "defect_part",
+        "x": 9,
+        "y": 33,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 58,
+        "y": 24,
+        "width": 27,
+        "height": 16
+      }
+    ],
+    "test_0014.png": [
+      {
+        "label": "foreign_object",
+        "x": 16,
+        "y": 44,
+        "width": 26,
+        "height": 24
+      },
+      {
+        "label": "good_part",
+        "x": 57,
+        "y": 33,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0015.png": [],
+    "test_0016.png": [
+      {
+        "label": "defect_part",
+        "x": 60,
+        "y": 23,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0017.png": [
+      {
+        "label": "foreign_object",
+        "x": 19,
+        "y": 12,
+        "width": 19,
+        "height": 30
+      }
+    ],
+    "test_0018.png": [
+      {
+        "label": "good_part",
+        "x": 24,
+        "y": 51,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0019.png": [
+      {
+        "label": "defect_part",
+        "x": 61,
+        "y": 51,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0020.png": [
+      {
+        "label": "foreign_object",
+        "x": 50,
+        "y": 40,
+        "width": 27,
+        "height": 15
+      }
+    ],
+    "test_0021.png": [
+      {
+        "label": "good_part",
+        "x": 11,
+        "y": 43,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0022.png": [
+      {
+        "label": "defect_part",
+        "x": 56,
+        "y": 42,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "test_0023.png": [
+      {
+        "label": "foreign_object",
+        "x": 6,
+        "y": 55,
+        "width": 30,
+        "height": 17
+      }
+    ],
+    "test_0024.png": [
+      {
+        "label": "good_part",
+        "x": 26,
+        "y": 53,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0025.png": [
+      {
+        "label": "defect_part",
+        "x": 16,
+        "y": 26,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 47,
+        "y": 55,
+        "width": 25,
+        "height": 14
+      }
+    ],
+    "test_0026.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 61,
+        "width": 25,
+        "height": 14
+      },
+      {
+        "label": "good_part",
+        "x": 57,
+        "y": 34,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "test_0027.png": [
+      {
+        "label": "good_part",
+        "x": 16,
+        "y": 38,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 52,
+        "y": 56,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "test_0028.png": [
+      {
+        "label": "defect_part",
+        "x": 13,
+        "y": 29,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 58,
+        "y": 22,
+        "width": 16,
+        "height": 27
+      }
+    ],
+    "test_0029.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 25,
+        "width": 18,
+        "height": 25
+      },
+      {
+        "label": "good_part",
+        "x": 64,
+        "y": 54,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0030.png": [],
+    "test_0031.png": [
+      {
+        "label": "defect_part",
+        "x": 24,
+        "y": 52,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "test_0032.png": [
+      {
+        "label": "foreign_object",
+        "x": 33,
+        "y": 18,
+        "width": 20,
+        "height": 28
+      }
+    ],
+    "test_0033.png": [
+      {
+        "label": "good_part",
+        "x": 20,
+        "y": 38,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "test_0034.png": [
+      {
+        "label": "defect_part",
+        "x": 57,
+        "y": 26,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0035.png": [
+      {
+        "label": "foreign_object",
+        "x": 50,
+        "y": 13,
+        "width": 20,
+        "height": 25
+      }
+    ],
+    "test_0036.png": [
+      {
+        "label": "good_part",
+        "x": 46,
+        "y": 50,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "test_0037.png": [
+      {
+        "label": "defect_part",
+        "x": 52,
+        "y": 18,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "test_0038.png": [
+      {
+        "label": "foreign_object",
+        "x": 49,
+        "y": 18,
+        "width": 20,
+        "height": 25
+      }
+    ],
+    "test_0039.png": [
+      {
+        "label": "good_part",
+        "x": 45,
+        "y": 50,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0040.png": [
+      {
+        "label": "defect_part",
+        "x": 20,
+        "y": 21,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 58,
+        "y": 42,
+        "width": 23,
+        "height": 28
+      }
+    ],
+    "test_0041.png": [
+      {
+        "label": "foreign_object",
+        "x": 23,
+        "y": 39,
+        "width": 18,
+        "height": 28
+      },
+      {
+        "label": "good_part",
+        "x": 62,
+        "y": 41,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0042.png": [
+      {
+        "label": "good_part",
+        "x": 15,
+        "y": 33,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 60,
+        "y": 23,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "test_0043.png": [
+      {
+        "label": "defect_part",
+        "x": 17,
+        "y": 40,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 52,
+        "y": 39,
+        "width": 25,
+        "height": 15
+      }
+    ],
+    "test_0044.png": [
+      {
+        "label": "foreign_object",
+        "x": 19,
+        "y": 38,
+        "width": 27,
+        "height": 15
+      },
+      {
+        "label": "good_part",
+        "x": 51,
+        "y": 47,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "test_0045.png": []
+  }
+}

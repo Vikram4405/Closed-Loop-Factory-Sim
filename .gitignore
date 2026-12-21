@@ -1,0 +1,25 @@
+# MATLAB / Simulink temporary & build caches
+*.asv
+*.autosave
+*.bak
+*.m~
+*.slxc
+slprj/
+**/slprj/
+slcov_output/
+**/slcov_output/
+
+# Compiled MEX binaries & intermediate object files
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# OS metadata
+.DS_Store
+Thumbs.db

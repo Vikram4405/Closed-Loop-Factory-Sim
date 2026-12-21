@@ -1,0 +1,1950 @@
+{
+  "version": 1,
+  "type": "bounding-box-labels",
+  "boundingBoxes": {
+    "train_0001.png": [
+      {
+        "label": "defect_part",
+        "x": 47,
+        "y": 56,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0002.png": [
+      {
+        "label": "foreign_object",
+        "x": 49,
+        "y": 14,
+        "width": 20,
+        "height": 25
+      }
+    ],
+    "train_0003.png": [
+      {
+        "label": "good_part",
+        "x": 23,
+        "y": 55,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0004.png": [
+      {
+        "label": "defect_part",
+        "x": 60,
+        "y": 46,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0005.png": [
+      {
+        "label": "foreign_object",
+        "x": 51,
+        "y": 13,
+        "width": 22,
+        "height": 25
+      }
+    ],
+    "train_0006.png": [
+      {
+        "label": "good_part",
+        "x": 24,
+        "y": 29,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0007.png": [
+      {
+        "label": "defect_part",
+        "x": 58,
+        "y": 46,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0008.png": [
+      {
+        "label": "foreign_object",
+        "x": 46,
+        "y": 13,
+        "width": 16,
+        "height": 27
+      }
+    ],
+    "train_0009.png": [
+      {
+        "label": "good_part",
+        "x": 48,
+        "y": 19,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0010.png": [
+      {
+        "label": "defect_part",
+        "x": 20,
+        "y": 36,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 56,
+        "y": 51,
+        "width": 28,
+        "height": 19
+      }
+    ],
+    "train_0011.png": [
+      {
+        "label": "foreign_object",
+        "x": 22,
+        "y": 36,
+        "width": 20,
+        "height": 26
+      },
+      {
+        "label": "good_part",
+        "x": 64,
+        "y": 17,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0012.png": [
+      {
+        "label": "good_part",
+        "x": 17,
+        "y": 56,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 55,
+        "y": 53,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0013.png": [
+      {
+        "label": "defect_part",
+        "x": 13,
+        "y": 48,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 56,
+        "y": 24,
+        "width": 24,
+        "height": 26
+      }
+    ],
+    "train_0014.png": [
+      {
+        "label": "foreign_object",
+        "x": 15,
+        "y": 17,
+        "width": 25,
+        "height": 20
+      },
+      {
+        "label": "good_part",
+        "x": 64,
+        "y": 22,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0015.png": [],
+    "train_0016.png": [
+      {
+        "label": "defect_part",
+        "x": 22,
+        "y": 29,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0017.png": [
+      {
+        "label": "foreign_object",
+        "x": 65,
+        "y": 14,
+        "width": 20,
+        "height": 25
+      }
+    ],
+    "train_0018.png": [
+      {
+        "label": "good_part",
+        "x": 44,
+        "y": 48,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0019.png": [
+      {
+        "label": "defect_part",
+        "x": 10,
+        "y": 47,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0020.png": [
+      {
+        "label": "foreign_object",
+        "x": 11,
+        "y": 15,
+        "width": 28,
+        "height": 18
+      }
+    ],
+    "train_0021.png": [
+      {
+        "label": "good_part",
+        "x": 35,
+        "y": 24,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0022.png": [
+      {
+        "label": "defect_part",
+        "x": 47,
+        "y": 27,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0023.png": [
+      {
+        "label": "foreign_object",
+        "x": 48,
+        "y": 23,
+        "width": 24,
+        "height": 22
+      }
+    ],
+    "train_0024.png": [
+      {
+        "label": "good_part",
+        "x": 16,
+        "y": 37,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0025.png": [
+      {
+        "label": "defect_part",
+        "x": 24,
+        "y": 18,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 61,
+        "y": 21,
+        "width": 24,
+        "height": 22
+      }
+    ],
+    "train_0026.png": [
+      {
+        "label": "foreign_object",
+        "x": 6,
+        "y": 33,
+        "width": 25,
+        "height": 18
+      },
+      {
+        "label": "good_part",
+        "x": 49,
+        "y": 46,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0027.png": [
+      {
+        "label": "good_part",
+        "x": 17,
+        "y": 23,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 59,
+        "y": 49,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0028.png": [
+      {
+        "label": "defect_part",
+        "x": 23,
+        "y": 33,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 54,
+        "y": 31,
+        "width": 26,
+        "height": 26
+      }
+    ],
+    "train_0029.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 53,
+        "width": 27,
+        "height": 15
+      },
+      {
+        "label": "good_part",
+        "x": 61,
+        "y": 19,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0030.png": [],
+    "train_0031.png": [
+      {
+        "label": "defect_part",
+        "x": 11,
+        "y": 22,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0032.png": [
+      {
+        "label": "foreign_object",
+        "x": 36,
+        "y": 39,
+        "width": 25,
+        "height": 14
+      }
+    ],
+    "train_0033.png": [
+      {
+        "label": "good_part",
+        "x": 55,
+        "y": 51,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0034.png": [
+      {
+        "label": "defect_part",
+        "x": 25,
+        "y": 41,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0035.png": [
+      {
+        "label": "foreign_object",
+        "x": 42,
+        "y": 45,
+        "width": 25,
+        "height": 18
+      }
+    ],
+    "train_0036.png": [
+      {
+        "label": "good_part",
+        "x": 29,
+        "y": 25,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0037.png": [
+      {
+        "label": "defect_part",
+        "x": 11,
+        "y": 22,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0038.png": [
+      {
+        "label": "foreign_object",
+        "x": 40,
+        "y": 15,
+        "width": 17,
+        "height": 29
+      }
+    ],
+    "train_0039.png": [
+      {
+        "label": "good_part",
+        "x": 14,
+        "y": 33,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0040.png": [
+      {
+        "label": "defect_part",
+        "x": 15,
+        "y": 42,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 59,
+        "y": 41,
+        "width": 25,
+        "height": 20
+      }
+    ],
+    "train_0041.png": [
+      {
+        "label": "foreign_object",
+        "x": 13,
+        "y": 28,
+        "width": 27,
+        "height": 15
+      },
+      {
+        "label": "good_part",
+        "x": 55,
+        "y": 22,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0042.png": [
+      {
+        "label": "good_part",
+        "x": 19,
+        "y": 31,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 61,
+        "y": 50,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0043.png": [
+      {
+        "label": "defect_part",
+        "x": 22,
+        "y": 18,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 63,
+        "y": 43,
+        "width": 27,
+        "height": 19
+      }
+    ],
+    "train_0044.png": [
+      {
+        "label": "foreign_object",
+        "x": 18,
+        "y": 37,
+        "width": 25,
+        "height": 17
+      },
+      {
+        "label": "good_part",
+        "x": 57,
+        "y": 51,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0045.png": [],
+    "train_0046.png": [
+      {
+        "label": "defect_part",
+        "x": 27,
+        "y": 46,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0047.png": [
+      {
+        "label": "foreign_object",
+        "x": 18,
+        "y": 33,
+        "width": 25,
+        "height": 14
+      }
+    ],
+    "train_0048.png": [
+      {
+        "label": "good_part",
+        "x": 12,
+        "y": 26,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0049.png": [
+      {
+        "label": "defect_part",
+        "x": 29,
+        "y": 39,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0050.png": [
+      {
+        "label": "foreign_object",
+        "x": 45,
+        "y": 13,
+        "width": 26,
+        "height": 26
+      }
+    ],
+    "train_0051.png": [
+      {
+        "label": "good_part",
+        "x": 47,
+        "y": 37,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0052.png": [
+      {
+        "label": "defect_part",
+        "x": 18,
+        "y": 37,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0053.png": [
+      {
+        "label": "foreign_object",
+        "x": 20,
+        "y": 29,
+        "width": 16,
+        "height": 25
+      }
+    ],
+    "train_0054.png": [
+      {
+        "label": "good_part",
+        "x": 19,
+        "y": 29,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0055.png": [
+      {
+        "label": "defect_part",
+        "x": 23,
+        "y": 38,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 63,
+        "y": 38,
+        "width": 26,
+        "height": 25
+      }
+    ],
+    "train_0056.png": [
+      {
+        "label": "foreign_object",
+        "x": 9,
+        "y": 19,
+        "width": 25,
+        "height": 16
+      },
+      {
+        "label": "good_part",
+        "x": 55,
+        "y": 55,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0057.png": [
+      {
+        "label": "good_part",
+        "x": 17,
+        "y": 31,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 57,
+        "y": 57,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0058.png": [
+      {
+        "label": "defect_part",
+        "x": 19,
+        "y": 52,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 48,
+        "y": 35,
+        "width": 25,
+        "height": 20
+      }
+    ],
+    "train_0059.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 52,
+        "width": 26,
+        "height": 18
+      },
+      {
+        "label": "good_part",
+        "x": 53,
+        "y": 52,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0060.png": [],
+    "train_0061.png": [
+      {
+        "label": "defect_part",
+        "x": 56,
+        "y": 32,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0062.png": [
+      {
+        "label": "foreign_object",
+        "x": 61,
+        "y": 33,
+        "width": 27,
+        "height": 21
+      }
+    ],
+    "train_0063.png": [
+      {
+        "label": "good_part",
+        "x": 33,
+        "y": 14,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0064.png": [
+      {
+        "label": "defect_part",
+        "x": 32,
+        "y": 48,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0065.png": [
+      {
+        "label": "foreign_object",
+        "x": 51,
+        "y": 22,
+        "width": 17,
+        "height": 25
+      }
+    ],
+    "train_0066.png": [
+      {
+        "label": "good_part",
+        "x": 51,
+        "y": 22,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0067.png": [
+      {
+        "label": "defect_part",
+        "x": 9,
+        "y": 41,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0068.png": [
+      {
+        "label": "foreign_object",
+        "x": 29,
+        "y": 28,
+        "width": 26,
+        "height": 30
+      }
+    ],
+    "train_0069.png": [
+      {
+        "label": "good_part",
+        "x": 26,
+        "y": 41,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0070.png": [
+      {
+        "label": "defect_part",
+        "x": 19,
+        "y": 44,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 63,
+        "y": 42,
+        "width": 22,
+        "height": 24
+      }
+    ],
+    "train_0071.png": [
+      {
+        "label": "foreign_object",
+        "x": 25,
+        "y": 46,
+        "width": 15,
+        "height": 26
+      },
+      {
+        "label": "good_part",
+        "x": 57,
+        "y": 23,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0072.png": [
+      {
+        "label": "good_part",
+        "x": 17,
+        "y": 41,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 59,
+        "y": 28,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0073.png": [
+      {
+        "label": "defect_part",
+        "x": 10,
+        "y": 53,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 57,
+        "y": 26,
+        "width": 27,
+        "height": 16
+      }
+    ],
+    "train_0074.png": [
+      {
+        "label": "foreign_object",
+        "x": 22,
+        "y": 46,
+        "width": 24,
+        "height": 27
+      },
+      {
+        "label": "good_part",
+        "x": 62,
+        "y": 23,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0075.png": [],
+    "train_0076.png": [
+      {
+        "label": "defect_part",
+        "x": 40,
+        "y": 15,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0077.png": [
+      {
+        "label": "foreign_object",
+        "x": 39,
+        "y": 33,
+        "width": 17,
+        "height": 29
+      }
+    ],
+    "train_0078.png": [
+      {
+        "label": "good_part",
+        "x": 11,
+        "y": 49,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0079.png": [
+      {
+        "label": "defect_part",
+        "x": 54,
+        "y": 36,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0080.png": [
+      {
+        "label": "foreign_object",
+        "x": 49,
+        "y": 37,
+        "width": 28,
+        "height": 19
+      }
+    ],
+    "train_0081.png": [
+      {
+        "label": "good_part",
+        "x": 46,
+        "y": 26,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0082.png": [
+      {
+        "label": "defect_part",
+        "x": 55,
+        "y": 30,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0083.png": [
+      {
+        "label": "foreign_object",
+        "x": 33,
+        "y": 44,
+        "width": 24,
+        "height": 26
+      }
+    ],
+    "train_0084.png": [
+      {
+        "label": "good_part",
+        "x": 19,
+        "y": 44,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0085.png": [
+      {
+        "label": "defect_part",
+        "x": 20,
+        "y": 49,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 58,
+        "y": 35,
+        "width": 18,
+        "height": 28
+      }
+    ],
+    "train_0086.png": [
+      {
+        "label": "foreign_object",
+        "x": 10,
+        "y": 27,
+        "width": 22,
+        "height": 28
+      },
+      {
+        "label": "good_part",
+        "x": 62,
+        "y": 56,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0087.png": [
+      {
+        "label": "good_part",
+        "x": 11,
+        "y": 15,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 52,
+        "y": 57,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0088.png": [
+      {
+        "label": "defect_part",
+        "x": 13,
+        "y": 45,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 49,
+        "y": 40,
+        "width": 28,
+        "height": 23
+      }
+    ],
+    "train_0089.png": [
+      {
+        "label": "foreign_object",
+        "x": 11,
+        "y": 54,
+        "width": 27,
+        "height": 15
+      },
+      {
+        "label": "good_part",
+        "x": 58,
+        "y": 33,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0090.png": [],
+    "train_0091.png": [
+      {
+        "label": "defect_part",
+        "x": 13,
+        "y": 15,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0092.png": [
+      {
+        "label": "foreign_object",
+        "x": 51,
+        "y": 48,
+        "width": 27,
+        "height": 28
+      }
+    ],
+    "train_0093.png": [
+      {
+        "label": "good_part",
+        "x": 20,
+        "y": 40,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0094.png": [
+      {
+        "label": "defect_part",
+        "x": 62,
+        "y": 18,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0095.png": [
+      {
+        "label": "foreign_object",
+        "x": 37,
+        "y": 15,
+        "width": 26,
+        "height": 24
+      }
+    ],
+    "train_0096.png": [
+      {
+        "label": "good_part",
+        "x": 24,
+        "y": 20,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0097.png": [
+      {
+        "label": "defect_part",
+        "x": 51,
+        "y": 24,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0098.png": [
+      {
+        "label": "foreign_object",
+        "x": 23,
+        "y": 43,
+        "width": 16,
+        "height": 29
+      }
+    ],
+    "train_0099.png": [
+      {
+        "label": "good_part",
+        "x": 49,
+        "y": 27,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0100.png": [
+      {
+        "label": "defect_part",
+        "x": 23,
+        "y": 27,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 54,
+        "y": 33,
+        "width": 17,
+        "height": 27
+      }
+    ],
+    "train_0101.png": [
+      {
+        "label": "foreign_object",
+        "x": 16,
+        "y": 18,
+        "width": 14,
+        "height": 25
+      },
+      {
+        "label": "good_part",
+        "x": 50,
+        "y": 25,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0102.png": [
+      {
+        "label": "good_part",
+        "x": 12,
+        "y": 44,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 56,
+        "y": 35,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0103.png": [
+      {
+        "label": "defect_part",
+        "x": 17,
+        "y": 45,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 64,
+        "y": 53,
+        "width": 16,
+        "height": 27
+      }
+    ],
+    "train_0104.png": [
+      {
+        "label": "foreign_object",
+        "x": 10,
+        "y": 57,
+        "width": 28,
+        "height": 22
+      },
+      {
+        "label": "good_part",
+        "x": 63,
+        "y": 54,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0105.png": [],
+    "train_0106.png": [
+      {
+        "label": "defect_part",
+        "x": 56,
+        "y": 18,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0107.png": [
+      {
+        "label": "foreign_object",
+        "x": 34,
+        "y": 38,
+        "width": 24,
+        "height": 22
+      }
+    ],
+    "train_0108.png": [
+      {
+        "label": "good_part",
+        "x": 25,
+        "y": 20,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0109.png": [
+      {
+        "label": "defect_part",
+        "x": 31,
+        "y": 49,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0110.png": [
+      {
+        "label": "foreign_object",
+        "x": 50,
+        "y": 48,
+        "width": 26,
+        "height": 24
+      }
+    ],
+    "train_0111.png": [
+      {
+        "label": "good_part",
+        "x": 53,
+        "y": 36,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0112.png": [
+      {
+        "label": "defect_part",
+        "x": 62,
+        "y": 53,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0113.png": [
+      {
+        "label": "foreign_object",
+        "x": 30,
+        "y": 47,
+        "width": 25,
+        "height": 20
+      }
+    ],
+    "train_0114.png": [
+      {
+        "label": "good_part",
+        "x": 39,
+        "y": 51,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0115.png": [
+      {
+        "label": "defect_part",
+        "x": 11,
+        "y": 20,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 60,
+        "y": 20,
+        "width": 24,
+        "height": 26
+      }
+    ],
+    "train_0116.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 34,
+        "width": 17,
+        "height": 28
+      },
+      {
+        "label": "good_part",
+        "x": 61,
+        "y": 54,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0117.png": [
+      {
+        "label": "good_part",
+        "x": 18,
+        "y": 49,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 62,
+        "y": 29,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0118.png": [
+      {
+        "label": "defect_part",
+        "x": 17,
+        "y": 46,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 55,
+        "y": 31,
+        "width": 24,
+        "height": 24
+      }
+    ],
+    "train_0119.png": [
+      {
+        "label": "foreign_object",
+        "x": 9,
+        "y": 23,
+        "width": 26,
+        "height": 24
+      },
+      {
+        "label": "good_part",
+        "x": 64,
+        "y": 14,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0120.png": [],
+    "train_0121.png": [
+      {
+        "label": "defect_part",
+        "x": 25,
+        "y": 35,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0122.png": [
+      {
+        "label": "foreign_object",
+        "x": 33,
+        "y": 35,
+        "width": 29,
+        "height": 16
+      }
+    ],
+    "train_0123.png": [
+      {
+        "label": "good_part",
+        "x": 40,
+        "y": 25,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0124.png": [
+      {
+        "label": "defect_part",
+        "x": 43,
+        "y": 31,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0125.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 37,
+        "width": 25,
+        "height": 22
+      }
+    ],
+    "train_0126.png": [
+      {
+        "label": "good_part",
+        "x": 38,
+        "y": 35,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0127.png": [
+      {
+        "label": "defect_part",
+        "x": 9,
+        "y": 31,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0128.png": [
+      {
+        "label": "foreign_object",
+        "x": 35,
+        "y": 18,
+        "width": 23,
+        "height": 30
+      }
+    ],
+    "train_0129.png": [
+      {
+        "label": "good_part",
+        "x": 56,
+        "y": 36,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0130.png": [
+      {
+        "label": "defect_part",
+        "x": 12,
+        "y": 31,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 48,
+        "y": 42,
+        "width": 26,
+        "height": 15
+      }
+    ],
+    "train_0131.png": [
+      {
+        "label": "foreign_object",
+        "x": 7,
+        "y": 21,
+        "width": 22,
+        "height": 24
+      },
+      {
+        "label": "good_part",
+        "x": 51,
+        "y": 36,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0132.png": [
+      {
+        "label": "good_part",
+        "x": 8,
+        "y": 27,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 54,
+        "y": 32,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0133.png": [
+      {
+        "label": "defect_part",
+        "x": 12,
+        "y": 27,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 64,
+        "y": 34,
+        "width": 20,
+        "height": 25
+      }
+    ],
+    "train_0134.png": [
+      {
+        "label": "foreign_object",
+        "x": 13,
+        "y": 47,
+        "width": 24,
+        "height": 22
+      },
+      {
+        "label": "good_part",
+        "x": 63,
+        "y": 23,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0135.png": [],
+    "train_0136.png": [
+      {
+        "label": "defect_part",
+        "x": 27,
+        "y": 35,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0137.png": [
+      {
+        "label": "foreign_object",
+        "x": 37,
+        "y": 23,
+        "width": 15,
+        "height": 26
+      }
+    ],
+    "train_0138.png": [
+      {
+        "label": "good_part",
+        "x": 52,
+        "y": 34,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0139.png": [
+      {
+        "label": "defect_part",
+        "x": 11,
+        "y": 20,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0140.png": [
+      {
+        "label": "foreign_object",
+        "x": 45,
+        "y": 16,
+        "width": 18,
+        "height": 25
+      }
+    ],
+    "train_0141.png": [
+      {
+        "label": "good_part",
+        "x": 45,
+        "y": 54,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0142.png": [
+      {
+        "label": "defect_part",
+        "x": 46,
+        "y": 27,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0143.png": [
+      {
+        "label": "foreign_object",
+        "x": 13,
+        "y": 39,
+        "width": 14,
+        "height": 25
+      }
+    ],
+    "train_0144.png": [
+      {
+        "label": "good_part",
+        "x": 39,
+        "y": 47,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0145.png": [
+      {
+        "label": "defect_part",
+        "x": 20,
+        "y": 22,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 58,
+        "y": 34,
+        "width": 25,
+        "height": 18
+      }
+    ],
+    "train_0146.png": [
+      {
+        "label": "foreign_object",
+        "x": 13,
+        "y": 51,
+        "width": 25,
+        "height": 14
+      },
+      {
+        "label": "good_part",
+        "x": 65,
+        "y": 51,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0147.png": [
+      {
+        "label": "good_part",
+        "x": 25,
+        "y": 23,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "defect_part",
+        "x": 55,
+        "y": 56,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0148.png": [
+      {
+        "label": "defect_part",
+        "x": 24,
+        "y": 33,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 49,
+        "y": 25,
+        "width": 25,
+        "height": 15
+      }
+    ],
+    "train_0149.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 24,
+        "width": 24,
+        "height": 22
+      },
+      {
+        "label": "good_part",
+        "x": 57,
+        "y": 27,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0150.png": [],
+    "train_0151.png": [
+      {
+        "label": "defect_part",
+        "x": 40,
+        "y": 18,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0152.png": [
+      {
+        "label": "foreign_object",
+        "x": 58,
+        "y": 43,
+        "width": 22,
+        "height": 28
+      }
+    ],
+    "train_0153.png": [
+      {
+        "label": "good_part",
+        "x": 46,
+        "y": 26,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0154.png": [
+      {
+        "label": "defect_part",
+        "x": 32,
+        "y": 53,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0155.png": [
+      {
+        "label": "foreign_object",
+        "x": 21,
+        "y": 35,
+        "width": 16,
+        "height": 25
+      }
+    ],
+    "train_0156.png": [
+      {
+        "label": "good_part",
+        "x": 24,
+        "y": 24,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0157.png": [
+      {
+        "label": "defect_part",
+        "x": 31,
+        "y": 23,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0158.png": [
+      {
+        "label": "foreign_object",
+        "x": 25,
+        "y": 23,
+        "width": 29,
+        "height": 16
+      }
+    ],
+    "train_0159.png": [
+      {
+        "label": "good_part",
+        "x": 38,
+        "y": 48,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0160.png": [
+      {
+        "label": "defect_part",
+        "x": 23,
+        "y": 28,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 61,
+        "y": 39,
+        "width": 15,
+        "height": 26
+      }
+    ],
+    "train_0161.png": [
+      {
+        "label": "foreign_object",
+        "x": 16,
+        "y": 54,
+        "width": 27,
+        "height": 15
+      },
+      {
+        "label": "good_part",
+        "x": 65,
+        "y": 19,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0162.png": [
+      {
+        "label": "good_part",
+        "x": 16,
+        "y": 17,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 63,
+        "y": 56,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0163.png": [
+      {
+        "label": "defect_part",
+        "x": 11,
+        "y": 40,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 52,
+        "y": 48,
+        "width": 26,
+        "height": 26
+      }
+    ],
+    "train_0164.png": [
+      {
+        "label": "foreign_object",
+        "x": 18,
+        "y": 33,
+        "width": 21,
+        "height": 28
+      },
+      {
+        "label": "good_part",
+        "x": 56,
+        "y": 20,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0165.png": [],
+    "train_0166.png": [
+      {
+        "label": "defect_part",
+        "x": 28,
+        "y": 54,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0167.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 17,
+        "width": 22,
+        "height": 25
+      }
+    ],
+    "train_0168.png": [
+      {
+        "label": "good_part",
+        "x": 15,
+        "y": 45,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0169.png": [
+      {
+        "label": "defect_part",
+        "x": 12,
+        "y": 34,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0170.png": [
+      {
+        "label": "foreign_object",
+        "x": 12,
+        "y": 17,
+        "width": 25,
+        "height": 20
+      }
+    ],
+    "train_0171.png": [
+      {
+        "label": "good_part",
+        "x": 36,
+        "y": 30,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0172.png": [
+      {
+        "label": "defect_part",
+        "x": 52,
+        "y": 13,
+        "width": 25,
+        "height": 25
+      }
+    ],
+    "train_0173.png": [
+      {
+        "label": "foreign_object",
+        "x": 18,
+        "y": 38,
+        "width": 29,
+        "height": 17
+      }
+    ],
+    "train_0174.png": [
+      {
+        "label": "good_part",
+        "x": 18,
+        "y": 50,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0175.png": [
+      {
+        "label": "defect_part",
+        "x": 16,
+        "y": 49,
+        "width": 21,
+        "height": 21
+      },
+      {
+        "label": "foreign_object",
+        "x": 52,
+        "y": 39,
+        "width": 24,
+        "height": 24
+      }
+    ],
+    "train_0176.png": [
+      {
+        "label": "foreign_object",
+        "x": 16,
+        "y": 43,
+        "width": 28,
+        "height": 22
+      },
+      {
+        "label": "good_part",
+        "x": 64,
+        "y": 45,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0177.png": [
+      {
+        "label": "good_part",
+        "x": 22,
+        "y": 42,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "defect_part",
+        "x": 62,
+        "y": 28,
+        "width": 21,
+        "height": 21
+      }
+    ],
+    "train_0178.png": [
+      {
+        "label": "defect_part",
+        "x": 13,
+        "y": 42,
+        "width": 23,
+        "height": 23
+      },
+      {
+        "label": "foreign_object",
+        "x": 60,
+        "y": 24,
+        "width": 25,
+        "height": 14
+      }
+    ],
+    "train_0179.png": [
+      {
+        "label": "foreign_object",
+        "x": 17,
+        "y": 39,
+        "width": 22,
+        "height": 25
+      },
+      {
+        "label": "good_part",
+        "x": 58,
+        "y": 30,
+        "width": 23,
+        "height": 23
+      }
+    ],
+    "train_0180.png": []
+  }
+}
