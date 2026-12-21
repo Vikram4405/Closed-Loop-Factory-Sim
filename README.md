@@ -1,5 +1,7 @@
 # Closed-Loop-Factory-Sim
 
+![Closed-Loop Factory Vision Sorter Cover](Photos/Closed_Loop_Factory_Sim_Cover.png)
+
 **Closed-Loop Factory Conveyor Belt Vision Inspection & Physical Simscape Mechatronic Sorter (`96×96` RGB FOMO + Linear Kalman Object Tracking)** — built with MATLAB, Simulink, Simscape, and the **[EdgeImpulse-MATLAB-Simulink-Toolbox](https://github.com/Vikram4405/EdgeImpulse-MATLAB-Simulink-Toolbox)**.
 
 ![Flat-Canvas Simulink & Simscape Schematic](Photos/Conveyor_Simulink_Flat_Canvas_Clean.png)
@@ -75,6 +77,54 @@ Closed-Loop-Factory-Sim/
 ├── .gitignore
 └── README.md
 ```
+
+---
+
+## Edge Impulse Studio Training & Post-Processing Guide
+
+You can either use the pre-trained C++ deployment archive included in [`Edge_Impulse_Model/conveor_belt-cpp-mcu-v1-impulse-#1.zip`](Edge_Impulse_Model/conveor_belt-cpp-mcu-v1-impulse-#1.zip) immediately, or train your own model from scratch in **Edge Impulse Studio** in ~3 minutes using the pre-labeled dataset:
+
+### Step 1 — Generate (or Use) the Pre-Labeled `96×96` RGB Dataset
+All `225` object-detection frames (`180` training + `45` testing) are pre-rendered in [`Dataset/FOMO_Conveyor_Sorter/`](Dataset/FOMO_Conveyor_Sorter/) with auto-generated Edge Impulse `bounding_boxes.labels` JSON metadata—**zero manual bounding-box drawing required** (or re-generate anytime in MATLAB via `generate_conveyor_fomo_dataset()`):
+- **`good_part`**: Machined green-teal anodized aluminum gear housing $\rightarrow$ *Pass Gate (Main Conveyor)*
+- **`defect_part`**: Overheated/cracked red-orange component with dark fracture $\rightarrow$ *Pneumatic Diverter Arm #1 (Reject Bin)*
+- **`foreign_object`**: Loose yellow-brass threaded hex bolt debris $\rightarrow$ *Emergency Belt Stop & Safety Alarm*
+- **Empty-belt background frames (~6.7%)**: Prevents false-positive triggers when the conveyor is empty.
+
+### Step 2 — Create Project & Upload Auto-Labeled Folders
+1. Create a new project in **Edge Impulse Studio** and set **Labeling method** to **`Bounding boxes (object detection)`**.
+2. Go to **Data acquisition $\rightarrow$ Upload data**:
+   - Set **Upload mode** to **`Select a folder`**, choose `Dataset/FOMO_Conveyor_Sorter/training`, select **`Training`**, and click **Upload data** *(Edge Impulse automatically parses `bounding_boxes.labels` and applies every bounding box!)*.
+   - Repeat for `Dataset/FOMO_Conveyor_Sorter/testing` into **`Testing`**.
+
+### Step 3 — Create & Train the FOMO Impulse (`96×96` RGB)
+1. Go to **Create impulse**:
+   - **Image data**: `96 × 96` px *(Resize mode: `Fit shortest axis` or `Squash`)*
+   - **Processing block**: **`Image`** *(Color depth: **`RGB`**)*
+   - **Learning block**: **`Object Detection (Images)`**
+   - Click **Save Impulse**, then under **Image** click **Save parameters $\rightarrow$ Generate features**.
+2. Go to **Object detection**:
+   - Choose model: **`FOMO (Faster Objects, More Objects) MobileNetV2 0.35`**
+   - Training settings: **`60` training cycles (epochs)**, Learning rate **`0.001`**, Data augmentation **enabled**
+   - Click **Save & train** *(achieves >95% F1 precision across all 3 conveyor classes on a `12×12` spatial centroid grid)*.
+
+### Step 4 — Configure Post-Processing (Linear Object Tracking Stabilization)
+To turn raw `8`-pixel FOMO grid centroids into **one smooth, persistent `#TrackID` per moving part** along the conveyor belt:
+1. Open **Post-processing** (Object tracking) in Edge Impulse Studio and upload [`Recordings/Conveyor_Raw_96x96_Stream.mp4`](Recordings/Conveyor_Raw_96x96_Stream.mp4) to preview continuous belt motion.
+2. Select **`Linear Tracking`** (`TinyEKF` Kalman + Exponential Moving Average filter) and apply these conveyor-calibrated parameters:
+
+| Parameter | Value | Purpose |
+| :--- | :---: | :--- |
+| **Keep grace** | **`3`** | Bridges 1–2 frame dips without leaving ghost IDs after parts exit the right edge |
+| **Max. observations** | **`5`** | Smooths 8 px FOMO grid steps into fluid linear conveyor motion |
+| **Threshold** *(Euclidean px)* | **`18`** | Links moving centroids (`~2.8 px/frame`) into **one permanent Track ID** across the `96×96` FOV while keeping separate parts (`>30 px` apart) distinct |
+| **Learn block `Score threshold`** | **`0.75`** | Suppresses secondary grid cells on elongated bolts so exactly **1 centroid** fires per object |
+
+3. Click **Save**.
+
+### Step 5 — Build C++ Library & Import into Simulink
+1. Go to **Deployment $\rightarrow$ C++ library $\rightarrow$ Build** *(Unoptimized `float32` or Quantized `int8` — both are supported)* and download the `.zip`.
+2. In Simulink, open `conveyor_sorter_sim.slx`, double-click the **`EI_Model`** block, click **`Browse & Build Edge Impulse .ZIP Model...`**, select your downloaded `.zip`, and press **Run (▶)**!
 
 ---
 
